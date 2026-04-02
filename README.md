@@ -3,6 +3,9 @@
 A responsive financial dashboard built with React, TypeScript, Vite, Tailwind CSS, Recharts, and Lucide React.  
 It helps users track their financial activity, explore transactions, and understand spending patterns through charts and insights.
 
+## Live Demo
+https://finanace-dashboard-vercel-fl4bmzpbx-lavanya074s-projects.vercel.app
+
 ## Features
 
 ### Core Features
